@@ -1,0 +1,2310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://DSorrow.com/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://DSorrow.com/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://DSorrow.com/">
+      <s:element name="hola">
+        <s:complexType />
+      </s:element>
+      <s:element name="holaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="holaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="longin_me">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="log" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="longin_meResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="longin_meResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="show_lista">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="show_listaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="show_listaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="show_lista2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="show_lista2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="show_lista2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="gen_pdf">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="gen_pdfResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="gen_pdfResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="gen_pdf_2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="gen_pdf_2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="gen_pdf_2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="login_questtablets">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="log" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="login_questtabletsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="login_questtabletsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_fuentes">
+        <s:complexType />
+      </s:element>
+      <s:element name="get_fuentesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_fuentesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="fuentes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="telefono" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="vendedor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fuente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="acuenta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="clavevend" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="emailvend" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="fuentesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fuentesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="fuentes2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="telefono" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="vendedor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fuente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="acuenta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="fuentes2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fuentes2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="enc2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="quien" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lugaragen" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="enc2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="enc2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="encuestas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tipoenc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="invord" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="encuesta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="encuestasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="encuestasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="encuestashyp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tipoenc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="invord" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="encuesta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="encuestashypResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="encuestashypResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Tfuentes_json">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha_ini" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha_fin" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Tfuentes_jsonResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Tfuentes_jsonResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="registro">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="registroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="registroResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="vendedores">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="metodo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="vendedoresResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="vendedoresResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="vendedores2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="vendedores2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="vendedores2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="modelos2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="modelos2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="modelos2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alert_login">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="log" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alert_loginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="alert_loginResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alert_login2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="log" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alert_login2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="alert_login2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="android_alertas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="tipoenc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencias" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ids_enc" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="android_alertasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="android_alertasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="android_alertas2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="agencias" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="android_alertas2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="android_alertas2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="insert_chat">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="insert_chatResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="insert_chatResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="insert_chat2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="insert_chat2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="insert_chat2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="select_chat">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_Talarmas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="select_chatResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="select_chatResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="chk_baneo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_user" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="chk_baneoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="chk_baneoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_email">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="remitente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="destino" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="asunto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_emailResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="send_emailResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_email2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="remitente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="destino" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="asunto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cuerpo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_email2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="send_email2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_email3">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="remitente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="destino" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="asunto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="telefono" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_lead" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_email3Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="send_email3Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="reg_call">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="iduser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="reg_callResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="reg_callResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="seguimiento">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_talarmas" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="idenc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="invord" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="conclusion" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="seguimientoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="seguimientoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="leer_seg">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_talarmas" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="leer_segResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="leer_segResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="update_token">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="login" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tokendevice" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="update_tokenResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="update_tokenResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="update_token2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="login" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tokendevice" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="update_token2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="update_token2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_campana">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="msg" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_talarmas" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_enc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tipoenc" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="send_campanaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="send_campanaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="agencias">
+        <s:complexType />
+      </s:element>
+      <s:element name="agenciasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="agenciasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="agencias2">
+        <s:complexType />
+      </s:element>
+      <s:element name="agencias2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="agencias2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="modelosws">
+        <s:complexType />
+      </s:element>
+      <s:element name="modeloswsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="modeloswsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="prospectos_redes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="telefono" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="acuenta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="prospectos_redesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="prospectos_redesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="llena_vend">
+        <s:complexType />
+      </s:element>
+      <s:element name="llena_vendResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="llena_vendResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ceo_encuestas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="encuesta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="resultado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ceo_encuestasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ceo_encuestasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="save_imagen">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="nombrearchivo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="imagen" type="s:base64Binary" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="save_imagenResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="save_imagenResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="mandar_cartas">
+        <s:complexType />
+      </s:element>
+      <s:element name="mandar_cartasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="mandar_cartasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="quest_updates">
+        <s:complexType />
+      </s:element>
+      <s:element name="quest_updatesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="quest_updatesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="newquest_login">
+        <s:complexType />
+      </s:element>
+      <s:element name="newquest_loginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="newquest_loginResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="rs_status">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_lead" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="hora" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="rs_statusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rs_statusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="link_to_rs_prospecto">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_lead" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="link_to_rs_prospectoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="link_to_rs_prospectoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="rsalert_users">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="marca" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="rsalert_usersResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rsalert_usersResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="resumen_rs">
+        <s:complexType />
+      </s:element>
+      <s:element name="resumen_rsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="resumen_rsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="resumen_rs2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="agencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="resumen_rs2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="resumen_rs2Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="resumen_rs3">
+        <s:complexType />
+      </s:element>
+      <s:element name="resumen_rs3Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="resumen_rs3Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="make_png">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_lead" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="htmlcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="folio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lostelefonos" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="make_pngResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="existeono">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_lead" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="existeonoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="existeonoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="holaSoapIn">
+    <wsdl:part name="parameters" element="tns:hola" />
+  </wsdl:message>
+  <wsdl:message name="holaSoapOut">
+    <wsdl:part name="parameters" element="tns:holaResponse" />
+  </wsdl:message>
+  <wsdl:message name="longin_meSoapIn">
+    <wsdl:part name="parameters" element="tns:longin_me" />
+  </wsdl:message>
+  <wsdl:message name="longin_meSoapOut">
+    <wsdl:part name="parameters" element="tns:longin_meResponse" />
+  </wsdl:message>
+  <wsdl:message name="show_listaSoapIn">
+    <wsdl:part name="parameters" element="tns:show_lista" />
+  </wsdl:message>
+  <wsdl:message name="show_listaSoapOut">
+    <wsdl:part name="parameters" element="tns:show_listaResponse" />
+  </wsdl:message>
+  <wsdl:message name="show_lista2SoapIn">
+    <wsdl:part name="parameters" element="tns:show_lista2" />
+  </wsdl:message>
+  <wsdl:message name="show_lista2SoapOut">
+    <wsdl:part name="parameters" element="tns:show_lista2Response" />
+  </wsdl:message>
+  <wsdl:message name="gen_pdfSoapIn">
+    <wsdl:part name="parameters" element="tns:gen_pdf" />
+  </wsdl:message>
+  <wsdl:message name="gen_pdfSoapOut">
+    <wsdl:part name="parameters" element="tns:gen_pdfResponse" />
+  </wsdl:message>
+  <wsdl:message name="gen_pdf_2SoapIn">
+    <wsdl:part name="parameters" element="tns:gen_pdf_2" />
+  </wsdl:message>
+  <wsdl:message name="gen_pdf_2SoapOut">
+    <wsdl:part name="parameters" element="tns:gen_pdf_2Response" />
+  </wsdl:message>
+  <wsdl:message name="login_questtabletsSoapIn">
+    <wsdl:part name="parameters" element="tns:login_questtablets" />
+  </wsdl:message>
+  <wsdl:message name="login_questtabletsSoapOut">
+    <wsdl:part name="parameters" element="tns:login_questtabletsResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_fuentesSoapIn">
+    <wsdl:part name="parameters" element="tns:get_fuentes" />
+  </wsdl:message>
+  <wsdl:message name="get_fuentesSoapOut">
+    <wsdl:part name="parameters" element="tns:get_fuentesResponse" />
+  </wsdl:message>
+  <wsdl:message name="fuentesSoapIn">
+    <wsdl:part name="parameters" element="tns:fuentes" />
+  </wsdl:message>
+  <wsdl:message name="fuentesSoapOut">
+    <wsdl:part name="parameters" element="tns:fuentesResponse" />
+  </wsdl:message>
+  <wsdl:message name="fuentes2SoapIn">
+    <wsdl:part name="parameters" element="tns:fuentes2" />
+  </wsdl:message>
+  <wsdl:message name="fuentes2SoapOut">
+    <wsdl:part name="parameters" element="tns:fuentes2Response" />
+  </wsdl:message>
+  <wsdl:message name="enc2SoapIn">
+    <wsdl:part name="parameters" element="tns:enc2" />
+  </wsdl:message>
+  <wsdl:message name="enc2SoapOut">
+    <wsdl:part name="parameters" element="tns:enc2Response" />
+  </wsdl:message>
+  <wsdl:message name="encuestasSoapIn">
+    <wsdl:part name="parameters" element="tns:encuestas" />
+  </wsdl:message>
+  <wsdl:message name="encuestasSoapOut">
+    <wsdl:part name="parameters" element="tns:encuestasResponse" />
+  </wsdl:message>
+  <wsdl:message name="encuestashypSoapIn">
+    <wsdl:part name="parameters" element="tns:encuestashyp" />
+  </wsdl:message>
+  <wsdl:message name="encuestashypSoapOut">
+    <wsdl:part name="parameters" element="tns:encuestashypResponse" />
+  </wsdl:message>
+  <wsdl:message name="Tfuentes_jsonSoapIn">
+    <wsdl:part name="parameters" element="tns:Tfuentes_json" />
+  </wsdl:message>
+  <wsdl:message name="Tfuentes_jsonSoapOut">
+    <wsdl:part name="parameters" element="tns:Tfuentes_jsonResponse" />
+  </wsdl:message>
+  <wsdl:message name="registroSoapIn">
+    <wsdl:part name="parameters" element="tns:registro" />
+  </wsdl:message>
+  <wsdl:message name="registroSoapOut">
+    <wsdl:part name="parameters" element="tns:registroResponse" />
+  </wsdl:message>
+  <wsdl:message name="vendedoresSoapIn">
+    <wsdl:part name="parameters" element="tns:vendedores" />
+  </wsdl:message>
+  <wsdl:message name="vendedoresSoapOut">
+    <wsdl:part name="parameters" element="tns:vendedoresResponse" />
+  </wsdl:message>
+  <wsdl:message name="vendedores2SoapIn">
+    <wsdl:part name="parameters" element="tns:vendedores2" />
+  </wsdl:message>
+  <wsdl:message name="vendedores2SoapOut">
+    <wsdl:part name="parameters" element="tns:vendedores2Response" />
+  </wsdl:message>
+  <wsdl:message name="modelos2SoapIn">
+    <wsdl:part name="parameters" element="tns:modelos2" />
+  </wsdl:message>
+  <wsdl:message name="modelos2SoapOut">
+    <wsdl:part name="parameters" element="tns:modelos2Response" />
+  </wsdl:message>
+  <wsdl:message name="alert_loginSoapIn">
+    <wsdl:part name="parameters" element="tns:alert_login" />
+  </wsdl:message>
+  <wsdl:message name="alert_loginSoapOut">
+    <wsdl:part name="parameters" element="tns:alert_loginResponse" />
+  </wsdl:message>
+  <wsdl:message name="alert_login2SoapIn">
+    <wsdl:part name="parameters" element="tns:alert_login2" />
+  </wsdl:message>
+  <wsdl:message name="alert_login2SoapOut">
+    <wsdl:part name="parameters" element="tns:alert_login2Response" />
+  </wsdl:message>
+  <wsdl:message name="android_alertasSoapIn">
+    <wsdl:part name="parameters" element="tns:android_alertas" />
+  </wsdl:message>
+  <wsdl:message name="android_alertasSoapOut">
+    <wsdl:part name="parameters" element="tns:android_alertasResponse" />
+  </wsdl:message>
+  <wsdl:message name="android_alertas2SoapIn">
+    <wsdl:part name="parameters" element="tns:android_alertas2" />
+  </wsdl:message>
+  <wsdl:message name="android_alertas2SoapOut">
+    <wsdl:part name="parameters" element="tns:android_alertas2Response" />
+  </wsdl:message>
+  <wsdl:message name="insert_chatSoapIn">
+    <wsdl:part name="parameters" element="tns:insert_chat" />
+  </wsdl:message>
+  <wsdl:message name="insert_chatSoapOut">
+    <wsdl:part name="parameters" element="tns:insert_chatResponse" />
+  </wsdl:message>
+  <wsdl:message name="insert_chat2SoapIn">
+    <wsdl:part name="parameters" element="tns:insert_chat2" />
+  </wsdl:message>
+  <wsdl:message name="insert_chat2SoapOut">
+    <wsdl:part name="parameters" element="tns:insert_chat2Response" />
+  </wsdl:message>
+  <wsdl:message name="select_chatSoapIn">
+    <wsdl:part name="parameters" element="tns:select_chat" />
+  </wsdl:message>
+  <wsdl:message name="select_chatSoapOut">
+    <wsdl:part name="parameters" element="tns:select_chatResponse" />
+  </wsdl:message>
+  <wsdl:message name="chk_baneoSoapIn">
+    <wsdl:part name="parameters" element="tns:chk_baneo" />
+  </wsdl:message>
+  <wsdl:message name="chk_baneoSoapOut">
+    <wsdl:part name="parameters" element="tns:chk_baneoResponse" />
+  </wsdl:message>
+  <wsdl:message name="send_emailSoapIn">
+    <wsdl:part name="parameters" element="tns:send_email" />
+  </wsdl:message>
+  <wsdl:message name="send_emailSoapOut">
+    <wsdl:part name="parameters" element="tns:send_emailResponse" />
+  </wsdl:message>
+  <wsdl:message name="send_email2SoapIn">
+    <wsdl:part name="parameters" element="tns:send_email2" />
+  </wsdl:message>
+  <wsdl:message name="send_email2SoapOut">
+    <wsdl:part name="parameters" element="tns:send_email2Response" />
+  </wsdl:message>
+  <wsdl:message name="send_email3SoapIn">
+    <wsdl:part name="parameters" element="tns:send_email3" />
+  </wsdl:message>
+  <wsdl:message name="send_email3SoapOut">
+    <wsdl:part name="parameters" element="tns:send_email3Response" />
+  </wsdl:message>
+  <wsdl:message name="reg_callSoapIn">
+    <wsdl:part name="parameters" element="tns:reg_call" />
+  </wsdl:message>
+  <wsdl:message name="reg_callSoapOut">
+    <wsdl:part name="parameters" element="tns:reg_callResponse" />
+  </wsdl:message>
+  <wsdl:message name="seguimientoSoapIn">
+    <wsdl:part name="parameters" element="tns:seguimiento" />
+  </wsdl:message>
+  <wsdl:message name="seguimientoSoapOut">
+    <wsdl:part name="parameters" element="tns:seguimientoResponse" />
+  </wsdl:message>
+  <wsdl:message name="leer_segSoapIn">
+    <wsdl:part name="parameters" element="tns:leer_seg" />
+  </wsdl:message>
+  <wsdl:message name="leer_segSoapOut">
+    <wsdl:part name="parameters" element="tns:leer_segResponse" />
+  </wsdl:message>
+  <wsdl:message name="update_tokenSoapIn">
+    <wsdl:part name="parameters" element="tns:update_token" />
+  </wsdl:message>
+  <wsdl:message name="update_tokenSoapOut">
+    <wsdl:part name="parameters" element="tns:update_tokenResponse" />
+  </wsdl:message>
+  <wsdl:message name="update_token2SoapIn">
+    <wsdl:part name="parameters" element="tns:update_token2" />
+  </wsdl:message>
+  <wsdl:message name="update_token2SoapOut">
+    <wsdl:part name="parameters" element="tns:update_token2Response" />
+  </wsdl:message>
+  <wsdl:message name="send_campanaSoapIn">
+    <wsdl:part name="parameters" element="tns:send_campana" />
+  </wsdl:message>
+  <wsdl:message name="send_campanaSoapOut">
+    <wsdl:part name="parameters" element="tns:send_campanaResponse" />
+  </wsdl:message>
+  <wsdl:message name="agenciasSoapIn">
+    <wsdl:part name="parameters" element="tns:agencias" />
+  </wsdl:message>
+  <wsdl:message name="agenciasSoapOut">
+    <wsdl:part name="parameters" element="tns:agenciasResponse" />
+  </wsdl:message>
+  <wsdl:message name="agencias2SoapIn">
+    <wsdl:part name="parameters" element="tns:agencias2" />
+  </wsdl:message>
+  <wsdl:message name="agencias2SoapOut">
+    <wsdl:part name="parameters" element="tns:agencias2Response" />
+  </wsdl:message>
+  <wsdl:message name="modeloswsSoapIn">
+    <wsdl:part name="parameters" element="tns:modelosws" />
+  </wsdl:message>
+  <wsdl:message name="modeloswsSoapOut">
+    <wsdl:part name="parameters" element="tns:modeloswsResponse" />
+  </wsdl:message>
+  <wsdl:message name="prospectos_redesSoapIn">
+    <wsdl:part name="parameters" element="tns:prospectos_redes" />
+  </wsdl:message>
+  <wsdl:message name="prospectos_redesSoapOut">
+    <wsdl:part name="parameters" element="tns:prospectos_redesResponse" />
+  </wsdl:message>
+  <wsdl:message name="llena_vendSoapIn">
+    <wsdl:part name="parameters" element="tns:llena_vend" />
+  </wsdl:message>
+  <wsdl:message name="llena_vendSoapOut">
+    <wsdl:part name="parameters" element="tns:llena_vendResponse" />
+  </wsdl:message>
+  <wsdl:message name="ceo_encuestasSoapIn">
+    <wsdl:part name="parameters" element="tns:ceo_encuestas" />
+  </wsdl:message>
+  <wsdl:message name="ceo_encuestasSoapOut">
+    <wsdl:part name="parameters" element="tns:ceo_encuestasResponse" />
+  </wsdl:message>
+  <wsdl:message name="save_imagenSoapIn">
+    <wsdl:part name="parameters" element="tns:save_imagen" />
+  </wsdl:message>
+  <wsdl:message name="save_imagenSoapOut">
+    <wsdl:part name="parameters" element="tns:save_imagenResponse" />
+  </wsdl:message>
+  <wsdl:message name="mandar_cartasSoapIn">
+    <wsdl:part name="parameters" element="tns:mandar_cartas" />
+  </wsdl:message>
+  <wsdl:message name="mandar_cartasSoapOut">
+    <wsdl:part name="parameters" element="tns:mandar_cartasResponse" />
+  </wsdl:message>
+  <wsdl:message name="quest_updatesSoapIn">
+    <wsdl:part name="parameters" element="tns:quest_updates" />
+  </wsdl:message>
+  <wsdl:message name="quest_updatesSoapOut">
+    <wsdl:part name="parameters" element="tns:quest_updatesResponse" />
+  </wsdl:message>
+  <wsdl:message name="newquest_loginSoapIn">
+    <wsdl:part name="parameters" element="tns:newquest_login" />
+  </wsdl:message>
+  <wsdl:message name="newquest_loginSoapOut">
+    <wsdl:part name="parameters" element="tns:newquest_loginResponse" />
+  </wsdl:message>
+  <wsdl:message name="rs_statusSoapIn">
+    <wsdl:part name="parameters" element="tns:rs_status" />
+  </wsdl:message>
+  <wsdl:message name="rs_statusSoapOut">
+    <wsdl:part name="parameters" element="tns:rs_statusResponse" />
+  </wsdl:message>
+  <wsdl:message name="link_to_rs_prospectoSoapIn">
+    <wsdl:part name="parameters" element="tns:link_to_rs_prospecto" />
+  </wsdl:message>
+  <wsdl:message name="link_to_rs_prospectoSoapOut">
+    <wsdl:part name="parameters" element="tns:link_to_rs_prospectoResponse" />
+  </wsdl:message>
+  <wsdl:message name="rsalert_usersSoapIn">
+    <wsdl:part name="parameters" element="tns:rsalert_users" />
+  </wsdl:message>
+  <wsdl:message name="rsalert_usersSoapOut">
+    <wsdl:part name="parameters" element="tns:rsalert_usersResponse" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rsSoapIn">
+    <wsdl:part name="parameters" element="tns:resumen_rs" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rsSoapOut">
+    <wsdl:part name="parameters" element="tns:resumen_rsResponse" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rs2SoapIn">
+    <wsdl:part name="parameters" element="tns:resumen_rs2" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rs2SoapOut">
+    <wsdl:part name="parameters" element="tns:resumen_rs2Response" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rs3SoapIn">
+    <wsdl:part name="parameters" element="tns:resumen_rs3" />
+  </wsdl:message>
+  <wsdl:message name="resumen_rs3SoapOut">
+    <wsdl:part name="parameters" element="tns:resumen_rs3Response" />
+  </wsdl:message>
+  <wsdl:message name="make_pngSoapIn">
+    <wsdl:part name="parameters" element="tns:make_png" />
+  </wsdl:message>
+  <wsdl:message name="make_pngSoapOut">
+    <wsdl:part name="parameters" element="tns:make_pngResponse" />
+  </wsdl:message>
+  <wsdl:message name="existeonoSoapIn">
+    <wsdl:part name="parameters" element="tns:existeono" />
+  </wsdl:message>
+  <wsdl:message name="existeonoSoapOut">
+    <wsdl:part name="parameters" element="tns:existeonoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WebServiceSoap">
+    <wsdl:operation name="hola">
+      <wsdl:input message="tns:holaSoapIn" />
+      <wsdl:output message="tns:holaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="longin_me">
+      <wsdl:input message="tns:longin_meSoapIn" />
+      <wsdl:output message="tns:longin_meSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="show_lista">
+      <wsdl:input message="tns:show_listaSoapIn" />
+      <wsdl:output message="tns:show_listaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="show_lista2">
+      <wsdl:input message="tns:show_lista2SoapIn" />
+      <wsdl:output message="tns:show_lista2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf">
+      <wsdl:input message="tns:gen_pdfSoapIn" />
+      <wsdl:output message="tns:gen_pdfSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf_2">
+      <wsdl:input message="tns:gen_pdf_2SoapIn" />
+      <wsdl:output message="tns:gen_pdf_2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="login_questtablets">
+      <wsdl:input message="tns:login_questtabletsSoapIn" />
+      <wsdl:output message="tns:login_questtabletsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_fuentes">
+      <wsdl:input message="tns:get_fuentesSoapIn" />
+      <wsdl:output message="tns:get_fuentesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="fuentes">
+      <wsdl:input message="tns:fuentesSoapIn" />
+      <wsdl:output message="tns:fuentesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="fuentes2">
+      <wsdl:input message="tns:fuentes2SoapIn" />
+      <wsdl:output message="tns:fuentes2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="enc2">
+      <wsdl:input message="tns:enc2SoapIn" />
+      <wsdl:output message="tns:enc2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="encuestas">
+      <wsdl:input message="tns:encuestasSoapIn" />
+      <wsdl:output message="tns:encuestasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="encuestashyp">
+      <wsdl:input message="tns:encuestashypSoapIn" />
+      <wsdl:output message="tns:encuestashypSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Tfuentes_json">
+      <wsdl:input message="tns:Tfuentes_jsonSoapIn" />
+      <wsdl:output message="tns:Tfuentes_jsonSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="registro">
+      <wsdl:input message="tns:registroSoapIn" />
+      <wsdl:output message="tns:registroSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="vendedores">
+      <wsdl:input message="tns:vendedoresSoapIn" />
+      <wsdl:output message="tns:vendedoresSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="vendedores2">
+      <wsdl:input message="tns:vendedores2SoapIn" />
+      <wsdl:output message="tns:vendedores2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="modelos2">
+      <wsdl:input message="tns:modelos2SoapIn" />
+      <wsdl:output message="tns:modelos2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="alert_login">
+      <wsdl:input message="tns:alert_loginSoapIn" />
+      <wsdl:output message="tns:alert_loginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="alert_login2">
+      <wsdl:input message="tns:alert_login2SoapIn" />
+      <wsdl:output message="tns:alert_login2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas">
+      <wsdl:input message="tns:android_alertasSoapIn" />
+      <wsdl:output message="tns:android_alertasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas2">
+      <wsdl:input message="tns:android_alertas2SoapIn" />
+      <wsdl:output message="tns:android_alertas2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat">
+      <wsdl:input message="tns:insert_chatSoapIn" />
+      <wsdl:output message="tns:insert_chatSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat2">
+      <wsdl:input message="tns:insert_chat2SoapIn" />
+      <wsdl:output message="tns:insert_chat2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="select_chat">
+      <wsdl:input message="tns:select_chatSoapIn" />
+      <wsdl:output message="tns:select_chatSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="chk_baneo">
+      <wsdl:input message="tns:chk_baneoSoapIn" />
+      <wsdl:output message="tns:chk_baneoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="send_email">
+      <wsdl:input message="tns:send_emailSoapIn" />
+      <wsdl:output message="tns:send_emailSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="send_email2">
+      <wsdl:input message="tns:send_email2SoapIn" />
+      <wsdl:output message="tns:send_email2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="send_email3">
+      <wsdl:input message="tns:send_email3SoapIn" />
+      <wsdl:output message="tns:send_email3SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="reg_call">
+      <wsdl:input message="tns:reg_callSoapIn" />
+      <wsdl:output message="tns:reg_callSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="seguimiento">
+      <wsdl:input message="tns:seguimientoSoapIn" />
+      <wsdl:output message="tns:seguimientoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="leer_seg">
+      <wsdl:input message="tns:leer_segSoapIn" />
+      <wsdl:output message="tns:leer_segSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="update_token">
+      <wsdl:input message="tns:update_tokenSoapIn" />
+      <wsdl:output message="tns:update_tokenSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="update_token2">
+      <wsdl:input message="tns:update_token2SoapIn" />
+      <wsdl:output message="tns:update_token2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="send_campana">
+      <wsdl:input message="tns:send_campanaSoapIn" />
+      <wsdl:output message="tns:send_campanaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="agencias">
+      <wsdl:input message="tns:agenciasSoapIn" />
+      <wsdl:output message="tns:agenciasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="agencias2">
+      <wsdl:input message="tns:agencias2SoapIn" />
+      <wsdl:output message="tns:agencias2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="modelosws">
+      <wsdl:input message="tns:modeloswsSoapIn" />
+      <wsdl:output message="tns:modeloswsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="prospectos_redes">
+      <wsdl:input message="tns:prospectos_redesSoapIn" />
+      <wsdl:output message="tns:prospectos_redesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="llena_vend">
+      <wsdl:input message="tns:llena_vendSoapIn" />
+      <wsdl:output message="tns:llena_vendSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ceo_encuestas">
+      <wsdl:input message="tns:ceo_encuestasSoapIn" />
+      <wsdl:output message="tns:ceo_encuestasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="save_imagen">
+      <wsdl:input message="tns:save_imagenSoapIn" />
+      <wsdl:output message="tns:save_imagenSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="mandar_cartas">
+      <wsdl:input message="tns:mandar_cartasSoapIn" />
+      <wsdl:output message="tns:mandar_cartasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="quest_updates">
+      <wsdl:input message="tns:quest_updatesSoapIn" />
+      <wsdl:output message="tns:quest_updatesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="newquest_login">
+      <wsdl:input message="tns:newquest_loginSoapIn" />
+      <wsdl:output message="tns:newquest_loginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="rs_status">
+      <wsdl:input message="tns:rs_statusSoapIn" />
+      <wsdl:output message="tns:rs_statusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="link_to_rs_prospecto">
+      <wsdl:input message="tns:link_to_rs_prospectoSoapIn" />
+      <wsdl:output message="tns:link_to_rs_prospectoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="rsalert_users">
+      <wsdl:input message="tns:rsalert_usersSoapIn" />
+      <wsdl:output message="tns:rsalert_usersSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs">
+      <wsdl:input message="tns:resumen_rsSoapIn" />
+      <wsdl:output message="tns:resumen_rsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs2">
+      <wsdl:input message="tns:resumen_rs2SoapIn" />
+      <wsdl:output message="tns:resumen_rs2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs3">
+      <wsdl:input message="tns:resumen_rs3SoapIn" />
+      <wsdl:output message="tns:resumen_rs3SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="make_png">
+      <wsdl:input message="tns:make_pngSoapIn" />
+      <wsdl:output message="tns:make_pngSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="existeono">
+      <wsdl:input message="tns:existeonoSoapIn" />
+      <wsdl:output message="tns:existeonoSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebServiceSoap" type="tns:WebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="hola">
+      <soap:operation soapAction="http://DSorrow.com/hola" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="longin_me">
+      <soap:operation soapAction="http://DSorrow.com/longin_me" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="show_lista">
+      <soap:operation soapAction="http://DSorrow.com/show_lista" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="show_lista2">
+      <soap:operation soapAction="http://DSorrow.com/show_lista2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf">
+      <soap:operation soapAction="http://DSorrow.com/gen_pdf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf_2">
+      <soap:operation soapAction="http://DSorrow.com/gen_pdf_2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="login_questtablets">
+      <soap:operation soapAction="http://DSorrow.com/login_questtablets" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_fuentes">
+      <soap:operation soapAction="http://DSorrow.com/get_fuentes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="fuentes">
+      <soap:operation soapAction="http://DSorrow.com/fuentes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="fuentes2">
+      <soap:operation soapAction="http://DSorrow.com/fuentes2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="enc2">
+      <soap:operation soapAction="http://DSorrow.com/enc2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="encuestas">
+      <soap:operation soapAction="http://DSorrow.com/encuestas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="encuestashyp">
+      <soap:operation soapAction="http://DSorrow.com/encuestashyp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Tfuentes_json">
+      <soap:operation soapAction="http://DSorrow.com/Tfuentes_json" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="registro">
+      <soap:operation soapAction="http://DSorrow.com/registro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="vendedores">
+      <soap:operation soapAction="http://DSorrow.com/vendedores" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="vendedores2">
+      <soap:operation soapAction="http://DSorrow.com/vendedores2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="modelos2">
+      <soap:operation soapAction="http://DSorrow.com/modelos2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alert_login">
+      <soap:operation soapAction="http://DSorrow.com/alert_login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alert_login2">
+      <soap:operation soapAction="http://DSorrow.com/alert_login2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas">
+      <soap:operation soapAction="http://DSorrow.com/android_alertas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas2">
+      <soap:operation soapAction="http://DSorrow.com/android_alertas2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat">
+      <soap:operation soapAction="http://DSorrow.com/insert_chat" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat2">
+      <soap:operation soapAction="http://DSorrow.com/insert_chat2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="select_chat">
+      <soap:operation soapAction="http://DSorrow.com/select_chat" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="chk_baneo">
+      <soap:operation soapAction="http://DSorrow.com/chk_baneo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email">
+      <soap:operation soapAction="http://DSorrow.com/send_email" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email2">
+      <soap:operation soapAction="http://DSorrow.com/send_email2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email3">
+      <soap:operation soapAction="http://DSorrow.com/send_email3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="reg_call">
+      <soap:operation soapAction="http://DSorrow.com/reg_call" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="seguimiento">
+      <soap:operation soapAction="http://DSorrow.com/seguimiento" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="leer_seg">
+      <soap:operation soapAction="http://DSorrow.com/leer_seg" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="update_token">
+      <soap:operation soapAction="http://DSorrow.com/update_token" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="update_token2">
+      <soap:operation soapAction="http://DSorrow.com/update_token2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_campana">
+      <soap:operation soapAction="http://DSorrow.com/send_campana" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="agencias">
+      <soap:operation soapAction="http://DSorrow.com/agencias" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="agencias2">
+      <soap:operation soapAction="http://DSorrow.com/agencias2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="modelosws">
+      <soap:operation soapAction="http://DSorrow.com/modelosws" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="prospectos_redes">
+      <soap:operation soapAction="http://DSorrow.com/prospectos_redes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="llena_vend">
+      <soap:operation soapAction="http://DSorrow.com/llena_vend" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ceo_encuestas">
+      <soap:operation soapAction="http://DSorrow.com/ceo_encuestas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="save_imagen">
+      <soap:operation soapAction="http://DSorrow.com/save_imagen" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mandar_cartas">
+      <soap:operation soapAction="http://DSorrow.com/mandar_cartas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="quest_updates">
+      <soap:operation soapAction="http://DSorrow.com/quest_updates" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="newquest_login">
+      <soap:operation soapAction="http://DSorrow.com/newquest_login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="rs_status">
+      <soap:operation soapAction="http://DSorrow.com/rs_status" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="link_to_rs_prospecto">
+      <soap:operation soapAction="http://DSorrow.com/link_to_rs_prospecto" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="rsalert_users">
+      <soap:operation soapAction="http://DSorrow.com/rsalert_users" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs">
+      <soap:operation soapAction="http://DSorrow.com/resumen_rs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs2">
+      <soap:operation soapAction="http://DSorrow.com/resumen_rs2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs3">
+      <soap:operation soapAction="http://DSorrow.com/resumen_rs3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="make_png">
+      <soap:operation soapAction="http://DSorrow.com/make_png" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="existeono">
+      <soap:operation soapAction="http://DSorrow.com/existeono" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceSoap12" type="tns:WebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="hola">
+      <soap12:operation soapAction="http://DSorrow.com/hola" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="longin_me">
+      <soap12:operation soapAction="http://DSorrow.com/longin_me" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="show_lista">
+      <soap12:operation soapAction="http://DSorrow.com/show_lista" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="show_lista2">
+      <soap12:operation soapAction="http://DSorrow.com/show_lista2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf">
+      <soap12:operation soapAction="http://DSorrow.com/gen_pdf" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="gen_pdf_2">
+      <soap12:operation soapAction="http://DSorrow.com/gen_pdf_2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="login_questtablets">
+      <soap12:operation soapAction="http://DSorrow.com/login_questtablets" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_fuentes">
+      <soap12:operation soapAction="http://DSorrow.com/get_fuentes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="fuentes">
+      <soap12:operation soapAction="http://DSorrow.com/fuentes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="fuentes2">
+      <soap12:operation soapAction="http://DSorrow.com/fuentes2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="enc2">
+      <soap12:operation soapAction="http://DSorrow.com/enc2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="encuestas">
+      <soap12:operation soapAction="http://DSorrow.com/encuestas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="encuestashyp">
+      <soap12:operation soapAction="http://DSorrow.com/encuestashyp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Tfuentes_json">
+      <soap12:operation soapAction="http://DSorrow.com/Tfuentes_json" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="registro">
+      <soap12:operation soapAction="http://DSorrow.com/registro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="vendedores">
+      <soap12:operation soapAction="http://DSorrow.com/vendedores" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="vendedores2">
+      <soap12:operation soapAction="http://DSorrow.com/vendedores2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="modelos2">
+      <soap12:operation soapAction="http://DSorrow.com/modelos2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alert_login">
+      <soap12:operation soapAction="http://DSorrow.com/alert_login" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alert_login2">
+      <soap12:operation soapAction="http://DSorrow.com/alert_login2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas">
+      <soap12:operation soapAction="http://DSorrow.com/android_alertas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="android_alertas2">
+      <soap12:operation soapAction="http://DSorrow.com/android_alertas2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat">
+      <soap12:operation soapAction="http://DSorrow.com/insert_chat" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="insert_chat2">
+      <soap12:operation soapAction="http://DSorrow.com/insert_chat2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="select_chat">
+      <soap12:operation soapAction="http://DSorrow.com/select_chat" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="chk_baneo">
+      <soap12:operation soapAction="http://DSorrow.com/chk_baneo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email">
+      <soap12:operation soapAction="http://DSorrow.com/send_email" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email2">
+      <soap12:operation soapAction="http://DSorrow.com/send_email2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_email3">
+      <soap12:operation soapAction="http://DSorrow.com/send_email3" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="reg_call">
+      <soap12:operation soapAction="http://DSorrow.com/reg_call" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="seguimiento">
+      <soap12:operation soapAction="http://DSorrow.com/seguimiento" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="leer_seg">
+      <soap12:operation soapAction="http://DSorrow.com/leer_seg" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="update_token">
+      <soap12:operation soapAction="http://DSorrow.com/update_token" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="update_token2">
+      <soap12:operation soapAction="http://DSorrow.com/update_token2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="send_campana">
+      <soap12:operation soapAction="http://DSorrow.com/send_campana" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="agencias">
+      <soap12:operation soapAction="http://DSorrow.com/agencias" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="agencias2">
+      <soap12:operation soapAction="http://DSorrow.com/agencias2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="modelosws">
+      <soap12:operation soapAction="http://DSorrow.com/modelosws" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="prospectos_redes">
+      <soap12:operation soapAction="http://DSorrow.com/prospectos_redes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="llena_vend">
+      <soap12:operation soapAction="http://DSorrow.com/llena_vend" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ceo_encuestas">
+      <soap12:operation soapAction="http://DSorrow.com/ceo_encuestas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="save_imagen">
+      <soap12:operation soapAction="http://DSorrow.com/save_imagen" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="mandar_cartas">
+      <soap12:operation soapAction="http://DSorrow.com/mandar_cartas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="quest_updates">
+      <soap12:operation soapAction="http://DSorrow.com/quest_updates" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="newquest_login">
+      <soap12:operation soapAction="http://DSorrow.com/newquest_login" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="rs_status">
+      <soap12:operation soapAction="http://DSorrow.com/rs_status" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="link_to_rs_prospecto">
+      <soap12:operation soapAction="http://DSorrow.com/link_to_rs_prospecto" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="rsalert_users">
+      <soap12:operation soapAction="http://DSorrow.com/rsalert_users" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs">
+      <soap12:operation soapAction="http://DSorrow.com/resumen_rs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs2">
+      <soap12:operation soapAction="http://DSorrow.com/resumen_rs2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="resumen_rs3">
+      <soap12:operation soapAction="http://DSorrow.com/resumen_rs3" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="make_png">
+      <soap12:operation soapAction="http://DSorrow.com/make_png" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="existeono">
+      <soap12:operation soapAction="http://DSorrow.com/existeono" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="WebServiceSoap" binding="tns:WebServiceSoap">
+      <soap:address location="http://192.168.11.171/ws2/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceSoap12" binding="tns:WebServiceSoap12">
+      <soap12:address location="http://192.168.11.171/ws2/WebService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
